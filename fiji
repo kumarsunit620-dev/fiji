@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STRATO - Coming Soon to Fiji</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #f4fbff 0%, #ffffff 100%);
+            color: #222;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .logo {
+            width: 100%;
+            max-width: 600px;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: #005b96;
+            margin-bottom: 20px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .tagline {
+            font-size: 1.35rem;
+            line-height: 1.8;
+            color: #555;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .divider {
+            width: 120px;
+            height: 4px;
+            background: #00b4d8;
+            margin: 35px auto;
+            border-radius: 10px;
+        }
+
+        footer {
+            margin-top: 60px;
+            color: #888;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            .tagline {
+                font-size: 1.1rem;
+            }
+
+            .logo {
+                max-width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <img src="STRATO LOGO.png" alt="STRATO Logo" class="logo">
+
+    <h1>Coming Soon to Fiji</h1>
+
+    <div class="divider"></div>
+
+    <p class="tagline">
+        Tropical-ready air conditioning designed for Fiji homes,
+        offices, hotels, and commercial spaces.
+    </p>
+
+    <footer>
+        © 2025 STRATO. All Rights Reserved.
+    </footer>
+
+</div>
+
+</body>
+</html>
